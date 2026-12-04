@@ -2,5 +2,7 @@
 .git
 *.md
 
-# don't ship the crack tool, people could use it to crack my box!
+# don't ship the crack tool, caesar or the wordlist file people could use it to crack my box!
 crack.py
+caesar.py
+wordlist.txt
